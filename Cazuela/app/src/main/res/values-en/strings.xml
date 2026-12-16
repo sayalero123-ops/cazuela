@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cazuela</string>
+    <string name="tipo_entrante">Starter</string>
+    <string name="tipo_primero">First course</string>
+    <string name="tipo_segundo">Main course</string>
+    <string name="tipo_postre">Dessert</string>
+    <string name="tipo_bebida">Drink</string>
+    <string name="tiempo_minutos">%1$d min</string>
+    <string name="ingredientes">Ingredients</string>
+    <string name="preparacion">Preparation</string>
+    <string name="dificultad">Difficulty %1$d/5</string>
+    <string name="marcar_favorita">Mark as favorite</string>
+    <string name="quitar_favorita">Unmark as favorite</string>
+    <string name="filtro_favoritas">Favorites</string>
+    <string name="campo_titulo">Title</string>
+    <string name="campo_tiempo">Time(mins)</string>
+    <string name="campo_tipo">Dish type</string>
+    <string name="campo_ingredientes">Ingredients (one per line)</string>
+    <string name="campo_preparacion">Steps (one per line)</string>
+    <string name="error_titulo">Enter a title</string>
+    <string name="error_tiempo">Enter a number of minutes greater than 0</string>
+    <string name="error_vacio">This field can\\\'t be empty</string>
+    <string name="guardar">Save</string>
+    <string name="titulo_nueva_receta">New recipe</string>
+    <string name="titulo_editar_receta">Edit recipe</string>
+    <string name="volver">Back</string>
+    <string name="anadir_receta">Add recipe</string>
+    <string name="mas_opciones">More options</string>
+    <string name="ordenar_nombre">Sort by name</string>
+    <string name="ordenar_tiempo">Sort by time</string>
+    <string name="editar">Edit</string>
+    <string name="borrar">Delete</string>
+    <string name="cancelar">Cancel</string>
+    <string name="dialogo_borrar_titulo">Delete recipe?</string>
+    <string name="dialogo_borrar_texto">\"%1$s\" will be removed from your recipes.</string>
+    <string name="aviso_borrada">Recipe deleted</string>
+    <string name="aviso_guardada">Recipe saved</string>
+    <string name="deshacer">Undo</string>
+    <string name="receta_no_existe">This recipe doesn\\\'t exist</string>
+    <string name="ver_receta">view recipe</string>
+</resources>
